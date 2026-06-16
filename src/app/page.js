@@ -1,65 +1,236 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <nav className="navbar">
+
+  <a href="#" className="logo">
+    <img src="/navbarlogo.png" alt="Katch A Bite" />
+  </a>
+
+  <div className="nav-links">
+    <a href="#menu">Menu</a>
+    <a href="#location">Location</a>
+    <a href="#contact">Order Now</a>
+  </div>
+</nav>
+
+      <main>
+        <section className="hero">
+          <div className="overlay"></div>
+
+          <div className="hero-content">
+            <h1>
+              Welcome.
+             <br />
+             You have arrived at Katch A Bite!
+            </h1>
+            <p>Every neighbourhood deserves great rolls. Yours just got the best.</p>
+            <a href="#menu" className="btn">View Menu</a>
+          </div>
+        </section>
+
+        <section id="why-us" className="section why-us">
+        <div className="why-us-image">
+         <img src="/wrap.jpg" alt="Katch A Bite Wrap" />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="why-us-content">
+        <span className="section-label">Fresh. Fast. Full of Flavour.</span>
+
+        <p>
+         At Katch a Bite!, we bring you fresh, flavorful rolls crafted from quality
+        ingredients and perfectly balanced spices. Every roll is made with care to
+        ensure a moist, mouthwatering bite — ideal for a fast yet fulfilling meal.
+        Discover great rolls, loaded fries, loaded chicken strips, chilled drinks,
+        and more, all under one roof.
+        </p>
         </div>
-      </main>
+      </section>
+
+        <section id="menu" className="section cards-section">
+          <h2>Our Favourites</h2>
+
+          <div className="cards">
+            <div className="card">
+              <h3>Chicken Rolls</h3>
+              <p>Juicy chicken wrapped with sauces, veggies, and flavour-packed fillings.</p>
+            </div>
+
+            <div className="card">
+              <h3>Beef Wraps</h3>
+              <p>Loaded beef wraps made fresh and served hot.</p>
+            </div>
+
+            <div className="card">
+              <h3>Veggie Rolls</h3>
+              <p>Fresh, colourful, and full of crunch.</p>
+            </div>
+
+            <div className="card">
+              <h3>Signature Sauces</h3>
+              <p>House-made sauces that make every bite better.</p>
+            </div>
+          </div>
+        </section>
+
+        <section className="section benefits">
+  <h2>Every Bite. Done Right</h2>
+
+  <div className="benefits-grid">
+    <div className="benefit-card">
+      <div className="benefit-icon">🌿</div>
+      <h3>Fresh Ingredients</h3>
+      <p>
+        Crafted using fresh, high-quality ingredients for maximum taste and quality.
+      </p>
     </div>
+
+    <div className="benefit-card">
+      <div className="benefit-icon">🌶️</div>
+      <h3>Full of Flavour</h3>
+      <p>
+        Deep, delicious flavour and just the right spice in every filling.
+      </p>
+    </div>
+
+    <div className="benefit-card">
+      <div className="benefit-icon">👨‍🍳</div>
+      <h3>Made with Care</h3>
+      <p>
+        Thoughtfully prepared so every bite tastes just as good as the last.
+      </p>
+    </div>
+
+    <div className="benefit-card">
+      <div className="benefit-icon">⚡</div>
+      <h3>Fast Service</h3>
+      <p>
+        Swift service that leaves you satisfied whether dining in or taking away.
+      </p>
+    </div>
+  </div>
+</section>
+
+        <section className="rolls-banner">
+  <div className="rolls-banner-overlay"></div>
+
+  <div className="rolls-banner-content">
+    <h2>Warm and Mouthwatering Rolls</h2>
+    <p>One Big Meal. Loaded with Rolls. Packed with More….</p>
+  </div>
+</section>
+
+        <section id="location" className="section location-section">
+
+  <div className="map-box">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d235.06840016732932!2d76.2722695246339!3d9.937297453012883!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0873528aad92bf%3A0x144edf99cd322db4!2sFRIESO!5e1!3m2!1sen!2skw!4v1781517130484!5m2!1sen!2skw"
+      width="100%"
+      height="100%"
+      style={{ border: 0 }}
+      allowFullScreen=""
+      loading="lazy"
+      referrerPolicy="no-referrer-when-downgrade"
+      title="Restaurant Location"
+    ></iframe>
+  </div>
+
+  <div className="location-content">
+
+    <span className="section-label">
+      TIME & LOCATION
+    </span>
+
+    <h2>
+      Craving? Drop by and Katch a Bite!
+    </h2>
+
+    <p>
+      Doors open. Rolls ready. And more…
+    </p>
+
+    <div className="location-info">
+      <h3>Opening Hours</h3>
+      <p>1 PM to 1 AM — walk right in.</p>
+    </div>
+
+    <div className="location-info">
+  <h3>Address</h3>
+  <p>
+    Shop No: 19/C11<br />
+    Que West Commercial Center<br />
+    Mattancherry Halt, Near ATS Hotel<br />
+    Willingdon Island<br />
+    Kochi - 682028
+  </p>
+</div>
+  </div>
+</section>
+
+        <section id="contact" className="section call-section">
+
+  <h2>
+    Hungry? Just give us a ring
+  </h2>
+
+  <p>
+    Your order. Your place. On your schedule.
+  </p>
+
+  <a href="tel:+96500000000" className="btn">
+    Order Now!
+  </a>
+
+</section>
+      </main>
+
+      <footer className="footer">
+
+  <div className="footer-section">
+    <h3>Corporate Address</h3>
+
+    <p>
+      Shop No: 19/C11<br />
+      Que West Commercial Center<br />
+      Mattancherry Halt, Near ATS Hotel<br />
+      Willingdon Island<br />
+      Kochi - 682028
+    </p>
+  </div>
+
+  <div className="footer-section">
+    <h3>🥙 Keep Rocking and Roll-ing</h3>
+
+    <p>When your cravings call. We answer.</p>
+  </div>
+
+  <div className="footer-section">
+    <h3>Follow Us</h3>
+
+    <div className="footer-socials">
+      <a
+        href="https://instagram.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Instagram
+      </a>
+
+      <a
+        href="https://facebook.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Facebook
+      </a>
+    </div>
+  </div>
+
+  <div className="footer-bottom">
+    © 2026 Katch A Bite. All rights reserved.
+  </div>
+
+</footer>
+    </>
   );
 }
