@@ -20,7 +20,7 @@ export default function Home() {
 
           <div className="hero-content">
             <h1>
-              Welcome.
+              Come on in.
              <br />
              You have arrived at Katch A Bite!
             </h1>
@@ -38,17 +38,17 @@ export default function Home() {
         <span className="section-label">Fresh. Fast. Full of Flavour.</span>
 
         <p>
-         At Katch a Bite!, we bring you fresh, flavorful rolls crafted from quality
-        ingredients and perfectly balanced spices. Every roll is made with care to
-        ensure a moist, mouthwatering bite — ideal for a fast yet fulfilling meal.
-        Discover great rolls, loaded fries, loaded chicken strips, chilled drinks,
-        and more, all under one roof.
+         At Katch a Bite, we serve up rolls, loaded fries, and chicken strips that
+        actually hit different — fresh ingredients, bold flavour & zero dry bites.
+        Every roll is packed with care for that juicy, sauce-dripping bite you keep
+        coming back for. Whether you need a quick fix or a full-on feast, we've
+        got loaded fries, chilled drinks, and more, all under one roof. 
         </p>
         </div>
       </section>
 
         <section id="menu" className="section cards-section">
-          <h2>Our Favourites</h2>
+          <h2>Our Besties</h2>
 
           <div className="cards">
             <div className="card">
@@ -79,17 +79,17 @@ export default function Home() {
   <div className="benefits-grid">
     <div className="benefit-card">
       <div className="benefit-icon">🌿</div>
-      <h3>Fresh Ingredients</h3>
+      <h3>Fresh Drip</h3>
       <p>
-        Crafted using fresh, high-quality ingredients for maximum taste and quality.
+        We source the crispest veggies and quality meats daily. No stale energy, no cheap fillers - just pure & vibrant flavours that look as good as they taste.
       </p>
     </div>
 
     <div className="benefit-card">
       <div className="benefit-icon">🌶️</div>
-      <h3>Full of Flavour</h3>
+      <h3>Flavour That Slaps</h3>
       <p>
-        Deep, delicious flavour and just the right spice in every filling.
+        We don't do bland. Expect heavy spice blends and bold flavors packed into every single filling to keep your tastebuds buzzing.
       </p>
     </div>
 
@@ -97,15 +97,15 @@ export default function Home() {
       <div className="benefit-icon">👨‍🍳</div>
       <h3>Made with Care</h3>
       <p>
-        Thoughtfully prepared so every bite tastes just as good as the last.
+        We don't leave great food to chance. Every bite is made to deliver the same flavor, quality, and satisfaction every time.
       </p>
     </div>
 
     <div className="benefit-card">
       <div className="benefit-icon">⚡</div>
-      <h3>Fast Service</h3>
+      <h3>Quickie Service</h3>
       <p>
-        Swift service that leaves you satisfied whether dining in or taking away.
+        We know you’re busy. Our crew is locked in to get your food out at hyper-speed, whether you're chilling with us or grabbing a bag to go.
       </p>
     </div>
   </div>
@@ -115,8 +115,8 @@ export default function Home() {
   <div className="rolls-banner-overlay"></div>
 
   <div className="rolls-banner-content">
-    <h2>Warm and Mouthwatering Rolls</h2>
-    <p>One Big Meal. Loaded with Rolls. Packed with More….</p>
+    <h2>The Kind of Rolls You Think About Later</h2>
+    <p>Enjoy thick, juicy rolls packed with rich sauces, fresh crunch, and all the extra sides your crew has been craving. Perfect for sharing—or keeping all to yourself.</p>
   </div>
 </section>
 
@@ -146,7 +146,7 @@ export default function Home() {
     </h2>
 
     <p>
-      Doors open. Rolls ready. And more…
+      Freshly Grilled. Fully Loaded. Open Till Late.
     </p>
 
     <div className="location-info">
@@ -187,14 +187,14 @@ export default function Home() {
       <footer className="footer">
 
   <div className="footer-section">
-    <h3>Corporate Address</h3>
+    <h3>The HQ</h3>
 
     <p>
-      Shop No: 19/C11<br />
+      Shop No: 30/19/C11<br />
       Que West Commercial Center<br />
       Mattancherry Halt, Near ATS Hotel<br />
       Willingdon Island<br />
-      Kochi - 682028
+      Kochi - 682029
     </p>
   </div>
 
@@ -227,7 +227,8 @@ export default function Home() {
   </div>
 
   <div className="footer-bottom">
-    © 2026 Katch A Bite. All rights reserved.
+    Trademark "Katch a Bite!" is owned by Katch a Bite! Private Ltd <br />
+    Copyright © 2026 Katch a Bite. All rights reserved.
   </div>
 
 </footer>
