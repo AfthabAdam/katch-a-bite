@@ -19,59 +19,98 @@ export default function Home() {
           <div className="overlay"></div>
 
           <div className="hero-content">
-            <h1>
-              Come on in.
-             <br />
-             You have arrived at Katch A Bite!
-            </h1>
+            <div className="hero-heading">
+  <h1>
+    Come on in.
+    <br />
+    You have arrived at
+  </h1>
+
+  <img
+    src="/herologo.png"
+    alt="Katch A Bite"
+    className="hero-logo"
+  />
+</div>
             <p>Every neighbourhood deserves great rolls. Yours just got the best.</p>
             <a href="#menu" className="btn">View Menu</a>
           </div>
         </section>
 
-        <section id="why-us" className="section why-us">
-        <div className="why-us-image">
-         <img src="/wrap.jpg" alt="Katch A Bite Wrap" />
-        </div>
+          <section id="menu" className="section cards-section">
+  <h2>Our Besties</h2>
 
-        <div className="why-us-content">
-        <span className="section-label">Fresh. Fast. Full of Flavour.</span>
+  <div className="cards">
+    <div className="card">
+      <div>
+        <h3>Loaded Rolls</h3>
+        <p>Juicy rolls loaded with meat/poultry/veggies, sauces, veggies, and flavour-packed fillings.</p>
+      </div>
+      <img src="/loaded-rolls.png" alt="Loaded Rolls" className="card-img" />
+    </div>
 
-        <p>
-         At Katch a Bite, we serve up rolls, loaded fries, and chicken strips that
-        actually hit different — fresh ingredients, bold flavour & zero dry bites.
-        Every roll is packed with care for that juicy, sauce-dripping bite you keep
-        coming back for. Whether you need a quick fix or a full-on feast, we've
-        got loaded fries, chilled drinks, and more, all under one roof. 
-        </p>
-        </div>
-      </section>
+    <div className="card">
+      <div>
+        <h3>Loaded Fries</h3>
+        <p>Crispy fries loaded with melted cheese, savoury toppings, bold sauces, and irresistible flavour.</p>
+      </div>
+      <img src="/loaded-fries.png" alt="Loaded Fries" className="card-img" />
+    </div>
 
-        <section id="menu" className="section cards-section">
-          <h2>Our Besties</h2>
+    <div className="card">
+      <div>
+        <h3>Chicken Strips</h3>
+        <p>Crispy on the outside, tender on the inside — chicken strips made for dipping and devouring.</p>
+      </div>
+      <img src="/chicken-strips.png" alt="Chicken Strips" className="card-img" />
+    </div>
 
-          <div className="cards">
-            <div className="card">
-              <h3>Chicken Rolls</h3>
-              <p>Juicy chicken wrapped with sauces, veggies, and flavour-packed fillings.</p>
-            </div>
+    <div className="card">
+      <div>
+        <h3>Stacked Burgers</h3>
+        <p>Perfectly grilled burgers packed with juicy goodness, fresh toppings, and irresistible flavour.</p>
+      </div>
+      <img src="/stacked-burgers.png" alt="Stacked Burgers" className="card-img" />
+    </div>
 
-            <div className="card">
-              <h3>Beef Wraps</h3>
-              <p>Loaded beef wraps made fresh and served hot.</p>
-            </div>
+    <div className="card">
+      <div>
+        <h3>Signature Sauces</h3>
+        <p>Handcrafted sauces that make every bite better — from creamy and smoky to spicy and bold.</p>
+      </div>
+      <img src="/signature-sauces.png" alt="Signature Sauces" className="card-img" />
+    </div>
 
-            <div className="card">
-              <h3>Veggie Rolls</h3>
-              <p>Fresh, colourful, and full of crunch.</p>
-            </div>
+    <div className="card">
+      <div>
+        <h3>Chill Sips</h3>
+        <p>Ice-cold refreshments served to be the perfect companion to every roll, fry, and bite.</p>
+      </div>
+      <img src="/chill-sips.png" alt="Chill Sips" className="card-img" />
+    </div>
+  </div>
+</section>
 
-            <div className="card">
-              <h3>Signature Sauces</h3>
-              <p>House-made sauces that make every bite better.</p>
-            </div>
-          </div>
-        </section>
+  <section id="why-us" className="about-hero-section">
+  <div className="about-hero-overlay"></div>
+
+  <div className="about-hero-content">
+    <h2>Fresh. Fast. Full of Flavour.</h2>
+
+    <p>
+      At Katch a Bite, we serve up rolls, loaded fries, and chicken strips that
+      actually hit different — fresh ingredients, bold flavour & zero dry bites.
+    </p>
+    
+    <p>
+    Every roll is packed with care for that juicy, sauce-dripping bite you keep
+      coming back for. Whether you need a quick fix or a full-on feast, we've got
+      loaded fries, chilled drinks, and more, all under one roof.
+      </p>
+
+  </div>
+</section>
+
 
         <section className="section benefits">
   <h2>Every Bite. Done Right</h2>
@@ -115,8 +154,8 @@ export default function Home() {
   <div className="rolls-banner-overlay"></div>
 
   <div className="rolls-banner-content">
-    <h2>The Kind of Rolls You Think About Later</h2>
-    <p>Enjoy thick, juicy rolls packed with rich sauces, fresh crunch, and all the extra sides your crew has been craving. Perfect for sharing—or keeping all to yourself.</p>
+    <h2>Rolls That Keep You Coming Back</h2>
+    <p>One massive meal. Thick, juicy rolls packed with rich sauces, fresh crunch, and all the extra sides your group chat keeps talking about.</p>
   </div>
 </section>
 
@@ -155,13 +194,12 @@ export default function Home() {
     </div>
 
     <div className="location-info">
-  <h3>Address</h3>
+  <h3>Our Location</h3>
   <p>
-    Shop No: 19/C11<br />
-    Que West Commercial Center<br />
-    Mattancherry Halt, Near ATS Hotel<br />
-    Willingdon Island<br />
-    Kochi - 682028
+    Door No. 30/19/C11<br />
+      Que West Commercial Center<br />
+      Willingdon Island South<br />
+      Matsyapuri, Kochi- 682029
   </p>
 </div>
   </div>
@@ -189,12 +227,10 @@ export default function Home() {
   <div className="footer-section">
     <h3>The HQ</h3>
 
-    <p>
-      Shop No: 30/19/C11<br />
+    <p>Door No. 30/19/C11<br />
       Que West Commercial Center<br />
-      Mattancherry Halt, Near ATS Hotel<br />
-      Willingdon Island<br />
-      Kochi - 682029
+      Willingdon Island South<br />
+      Matsyapuri, Kochi- 682029
     </p>
   </div>
 
@@ -228,7 +264,7 @@ export default function Home() {
 
   <div className="footer-bottom">
     Trademark "Katch a Bite!" is owned by Katch a Bite! Private Ltd <br />
-    Copyright © 2026 Katch a Bite. All rights reserved.
+    Copyright © 2026 Katch a Bite!. All rights reserved.
   </div>
 
 </footer>
