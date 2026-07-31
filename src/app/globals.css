@@ -359,89 +359,13 @@ body {
   color: #aaa;
 }
 
-/* MOBILE */
-
-@media (max-width: 900px) {
-  .hero-content h1 {
-    font-size: 3rem;
-    
-.nav-links {
-  gap: 20px;
-}
-
-.about-hero-section {
-  min-height: 650px;
-  background-position: left center;
-}
-
-.about-hero-content {
-  width: 90%;
-  margin: auto;
-}
-
-.about-hero-content h2 {
-  font-size: 2.5rem;
-}
-
-.benefits-grid {
-grid-template-columns: 1fr;
- 
-.rolls-banner-content h2 {
-font-size: 2.5rem;
-}
-
-.rolls-banner-content p {
-  font-size: 1.1rem;
-} 
-}
-.location-section {
-  flex-direction: column;
-}
-
-.location-content h2 {
-  font-size: 2.4rem;
-}
-
-.map-box {
-  min-height: 320px;
-}
-  }
-
-  .cards {
-    grid-template-columns: 1fr;
-  }
-
-  .image-text {
-    flex-direction: column;
-  }
-
-  .nav-links {
-    display: none;
-  }
-}
-
-.card {
-  padding: 30px 120px 30px 28px;
-}
-
-.card-img {
-  width: 85px;
-  height: 85px;
-}
-
-  .footer-main {
-    grid-template-columns: 1fr;
-  }
-
-.hero {
-  min-height: 85vh;
-}
+/* ROLLS BANNER */
 
 .rolls-banner {
   min-height: 70vh;
   position: relative;
 
-  background-image: url("/rolls.jpg");
+  background-image: url("/katch it love it image for website.jpg");
   background-size: cover;
   background-position: center;
 
@@ -474,57 +398,141 @@ font-size: 2.5rem;
 
 .rolls-banner-content p {
   font-size: 1.5rem;
+  line-height: 1.6;
 }
 
+
+/* LOCATION */
+
 .location-section {
-  display: flex;
-  align-items: stretch;
-  gap: 50px;
-  background: #fff7f3;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 65px;
+  align-items: center;
+
+  background: #ffffff;
 }
 
 .map-box {
-  flex: 1;
-  min-height: 420px;
+  min-height: 520px;
   border-radius: 28px;
   overflow: hidden;
-  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+
+  box-shadow: 0 22px 55px rgba(30, 59, 46, 0.14);
+}
+
+.map-box iframe {
+  display: block;
+  width: 100%;
+  min-height: 520px;
 }
 
 .location-content {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  max-width: 620px;
+}
+
+.location-label {
+  display: block;
+
+  color: #c65a3d;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+
+  margin-bottom: 12px;
 }
 
 .location-content h2 {
-  font-size: 3rem;
-  line-height: 1.1;
-  margin-bottom: 20px;
+  color: #1e3b2e;
+  font-size: 3.25rem;
+  line-height: 1.05;
+
+  margin-bottom: 22px;
 }
 
-.location-content > p {
+.location-intro {
+  color: #555;
   font-size: 1.2rem;
-  margin-bottom: 35px;
-  color: #444;
+  line-height: 1.6;
+
+  margin-bottom: 38px;
+}
+
+.location-details {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
 }
 
 .location-info {
-  margin-bottom: 25px;
-  padding-left: 18px;
-  border-left: 4px solid #C65A3D;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.location-icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #c65a3d;
+  border: 2px solid #c65a3d;
+  border-radius: 50%;
+}
+
+.location-info > div:last-child {
+  padding-left: 20px;
+  border-left: 4px solid #c65a3d;
 }
 
 .location-info h3 {
+  color: #1e3b2e;
+  font-size: 1.3rem;
+
   margin-bottom: 8px;
-  color: #222;
 }
 
 .location-info p {
   color: #555;
-  line-height: 1.6;
+  line-height: 1.7;
 }
+
+.directions-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: fit-content;
+
+  margin-top: 35px;
+  padding: 15px 28px;
+
+  background: #c65a3d;
+  color: white;
+
+  text-decoration: none;
+  font-weight: 700;
+
+  border-radius: 10px;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.directions-btn:hover {
+  background: #1e3b2e;
+  transform: translateY(-2px);
+}
+
+
+/* CALL SECTION */
 
 .call-section {
   text-align: center;
@@ -539,5 +547,289 @@ font-size: 2.5rem;
 .call-section p {
   font-size: 1.3rem;
   color: #555;
+
   margin-bottom: 55px;
+}
+
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 12px 5%;
+  }
+
+  .logo img {
+    height: 34px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+
+  .hero {
+    min-height: 85vh;
+  }
+
+  .hero-content {
+    padding-top: 70px;
+  }
+
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+
+  .hero-logo {
+    width: 300px;
+  }
+
+  .hero-content p {
+    font-size: 1.1rem;
+  }
+
+  .section {
+    padding: 75px 6%;
+  }
+
+  .section h2 {
+    font-size: 2.2rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 25px 20px 25px 25px;
+    min-height: 160px;
+  }
+
+  .card > div {
+    padding-right: 15px;
+  }
+
+  .card-img {
+    width: 120px;
+    height: 120px;
+    margin-right: -15px;
+  }
+
+  .about-hero-section {
+    min-height: 650px;
+    background-position: left center;
+  }
+
+  .about-hero-content {
+    position: relative;
+    top: auto;
+    right: auto;
+    transform: none;
+
+    width: 88%;
+    max-width: 560px;
+
+    margin-left: auto;
+    margin-right: auto;
+    padding: 60px 0;
+  }
+
+  .about-hero-content h2 {
+    font-size: 2.5rem;
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rolls-banner-content h2 {
+    font-size: 2.8rem;
+  }
+
+  .rolls-banner-content p {
+    font-size: 1.15rem;
+  }
+
+  .location-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .map-box {
+    min-height: 390px;
+  }
+
+  .map-box iframe {
+    min-height: 390px;
+  }
+
+  .location-content {
+    max-width: none;
+  }
+
+  .location-content h2 {
+    font-size: 2.6rem;
+  }
+
+  .directions-btn {
+    width: 100%;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-bottom {
+    margin-top: 10px;
+  }
+
+  .call-section h2 {
+    font-size: 2.7rem;
+  }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 10px 5%;
+  }
+
+  .logo img {
+    height: 30px;
+  }
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a {
+    font-size: 0.78rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.35rem;
+  }
+
+  .hero-logo {
+    width: 245px;
+    margin: 14px auto;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .btn {
+    padding: 14px 27px;
+  }
+
+  .section {
+    padding: 65px 5%;
+  }
+
+  .cards {
+    gap: 20px;
+  }
+
+  .card {
+    padding: 24px 12px 24px 22px;
+  }
+
+  .card h3 {
+    font-size: 1.1rem;
+  }
+
+  .card p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .card-img {
+    width: 95px;
+    height: 95px;
+    margin-right: -8px;
+  }
+
+  .about-hero-section {
+    min-height: 620px;
+  }
+
+  .about-hero-content {
+    width: 90%;
+  }
+
+  .about-hero-content h2 {
+    font-size: 2rem;
+  }
+
+  .about-hero-content p {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rolls-banner {
+    min-height: 60vh;
+  }
+
+  .rolls-banner-content h2 {
+    font-size: 2.2rem;
+  }
+
+  .rolls-banner-content p {
+    font-size: 1rem;
+  }
+
+  .map-box {
+    min-height: 320px;
+    border-radius: 20px;
+  }
+
+  .map-box iframe {
+    min-height: 320px;
+  }
+
+  .location-content h2 {
+    font-size: 2.25rem;
+  }
+
+  .location-intro {
+    font-size: 1.05rem;
+  }
+
+  .location-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .location-info {
+    gap: 12px;
+  }
+
+  .location-info > div:last-child {
+    padding-left: 14px;
+  }
+
+  .call-section h2 {
+    font-size: 2.3rem;
+  }
+
+  .call-section p {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+  }
+
+  .footer {
+    padding: 55px 6% 25px;
+  }
 }

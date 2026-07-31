@@ -1,3 +1,5 @@
+import { Clock3, MapPin, Navigation } from "lucide-react";
+
 export default function Home() {
   return (
     <>
@@ -10,7 +12,7 @@ export default function Home() {
   <div className="nav-links">
     <a href="#menu">Menu</a>
     <a href="#location">Location</a>
-    <a href="#contact">Order Now</a>
+    <a href="tel:+918943936410">Order Now</a>
   </div>
 </nav>
 
@@ -160,48 +162,75 @@ export default function Home() {
 </section>
 
         <section id="location" className="section location-section">
-
   <div className="map-box">
     <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d235.06840016732932!2d76.2722695246339!3d9.937297453012883!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0873528aad92bf%3A0x144edf99cd322db4!2sFRIESO!5e1!3m2!1sen!2skw!4v1781517130484!5m2!1sen!2skw"
+      src="YOUR_GOOGLE_MAPS_EMBED_LINK"
       width="100%"
       height="100%"
       style={{ border: 0 }}
       allowFullScreen=""
       loading="lazy"
       referrerPolicy="no-referrer-when-downgrade"
-      title="Restaurant Location"
+      title="Katch A Bite Location"
     ></iframe>
   </div>
 
   <div className="location-content">
-
-    <span className="section-label">
-      TIME & LOCATION
-    </span>
+    <span className="location-label">Time & Location</span>
 
     <h2>
-      Craving? Drop by and Katch a Bite!
+      Craving? Drop by and
+      <br />
+      Katch a Bite!
     </h2>
 
-    <p>
-      Freshly Grilled. Fully Loaded. Open Till Late.
+    <p className="location-intro">
+      Freshly grilled. Fully loaded. Open till late.
     </p>
 
-    <div className="location-info">
-      <h3>Opening Hours</h3>
-      <p>1 PM to 1 AM — walk right in.</p>
+    <div className="location-details">
+      <div className="location-info">
+        <div className="location-icon">
+          <Clock3 size={25} />
+        </div>
+
+        <div>
+          <h3>Opening Hours</h3>
+          <p>1 PM to 1 AM — walk right in.</p>
+        </div>
+      </div>
+
+      <div className="location-info">
+        <div className="location-icon">
+          <MapPin size={25} />
+        </div>
+
+        <div>
+          <h3>Our Location</h3>
+          <p>
+            Shop No: 30/19/C11
+            <br />
+            Que West Commercial Center
+            <br />
+            Willingdon Island South
+            <br />
+            Matsyapuri
+            <br />
+            Kochi- 682029
+          </p>
+        </div>
+      </div>
     </div>
 
-    <div className="location-info">
-  <h3>Our Location</h3>
-  <p>
-    Door No. 30/19/C11<br />
-      Que West Commercial Center<br />
-      Willingdon Island South<br />
-      Matsyapuri, Kochi- 682029
-  </p>
-</div>
+    <a
+      href="YOUR_GOOGLE_MAPS_DIRECTIONS_LINK"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="directions-btn"
+    >
+      <Navigation size={21} />
+      Get Directions
+    </a>
   </div>
 </section>
 
@@ -215,7 +244,7 @@ export default function Home() {
     Your order. Your place. On your schedule.
   </p>
 
-  <a href="tel:+96500000000" className="btn">
+  <a href="tel:+918943936410" className="btn">
     Order Now!
   </a>
 
