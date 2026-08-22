@@ -163,17 +163,17 @@ export default function Home() {
 
         <section id="location" className="section location-section">
   <div className="map-box">
-    <iframe
-      src="YOUR_GOOGLE_MAPS_EMBED_LINK"
-      width="100%"
-      height="100%"
-      style={{ border: 0 }}
-      allowFullScreen=""
-      loading="lazy"
-      referrerPolicy="no-referrer-when-downgrade"
-      title="Katch A Bite Location"
-    ></iframe>
-  </div>
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3761.096673494807!2d76.2724396!3d9.9371!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b08730075054bfd%3A0xb8aaf0a2ef1dfd86!2sKatch%20a%20Bite!5e1!3m2!1sen!2skw!4v1787393079456!5m2!1sen!2skw"
+    width="100%"
+    height="100%"
+    style={{ border: 0 }}
+    allowFullScreen
+    loading="lazy"
+    referrerPolicy="strict-origin-when-cross-origin"
+    title="Katch A Bite Location"
+  ></iframe>
+</div>
 
   <div className="location-content">
     <span className="location-label">Time & Location</span>
@@ -196,7 +196,7 @@ export default function Home() {
 
         <div>
           <h3>Opening Hours</h3>
-          <p>1 PM to 1 AM — walk right in.</p>
+          <p>4 PM to 12 AM — walk right in.</p>
         </div>
       </div>
 
