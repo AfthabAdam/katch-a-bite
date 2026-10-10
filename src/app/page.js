@@ -10,7 +10,9 @@ export default function Home() {
   </a>
 
   <div className="nav-links">
-    <a href="#menu">Menu</a>
+    <a href="/KAB-menu.pdf" target="_blank" rel="noopener noreferrer">
+  Menu
+</a>
     <a href="#location">Location</a>
     <a href="tel:+918943936410">Order Now</a>
   </div>
@@ -35,7 +37,14 @@ export default function Home() {
   />
 </div>
             <p>Every neighbourhood deserves great rolls. Yours just got the best.</p>
-            <a href="#menu" className="btn">View Menu</a>
+            <a
+  href="/menu.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="btn"
+>
+  View Menu
+</a>
           </div>
         </section>
 
