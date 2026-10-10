@@ -38,7 +38,7 @@ export default function Home() {
 </div>
             <p>Every neighbourhood deserves great rolls. Yours just got the best.</p>
             <a
-  href="/menu.pdf"
+  href="/KAB-menu.pdf"
   target="_blank"
   rel="noopener noreferrer"
   className="btn"
